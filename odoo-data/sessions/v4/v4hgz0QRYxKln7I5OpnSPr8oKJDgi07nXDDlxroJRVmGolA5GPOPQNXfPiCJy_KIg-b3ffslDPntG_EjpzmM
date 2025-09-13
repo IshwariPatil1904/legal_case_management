@@ -1,0 +1,1 @@
+{"context": {"lang": "en_US", "tz": "Asia/Kolkata", "uid": 2}, "db": "legal_db", "debug": "1", "login": "admin@example.com", "uid": 2, "session_token": "5169d0616825f93cb8d801fe6c4206d08c11f9f2fa7f85f00115c9aecfb89ef3", "_trace": [{"platform": "windows", "browser": "chrome", "ip_address": "172.18.0.1", "first_activity": 1757671446, "last_activity": 1757678794}]}
